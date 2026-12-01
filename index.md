@@ -50,4 +50,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+My favorite lab was Lab 9 because I liked comparing how fast different sorting algorithms are. Quick sort was the hardest part for me, but I learned how to choose the right algorithm for a problem.
